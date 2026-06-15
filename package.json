@@ -1,0 +1,20 @@
+{
+  "name": "codex-hook-monitor",
+  "version": "0.1.0",
+  "description": "Local-first DevTools and flight recorder for Codex agents.",
+  "type": "module",
+  "bin": {
+    "chm": "./bin/chm.js",
+    "codex-hook-monitor": "./bin/chm.js"
+  },
+  "scripts": {
+    "doctor": "node ./bin/chm.js doctor",
+    "scan": "node ./bin/chm.js scan",
+    "open": "node ./bin/chm.js open",
+    "test:smoke": "node ./scripts/smoke-test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}
